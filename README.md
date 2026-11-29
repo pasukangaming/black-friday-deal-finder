@@ -1,11 +1,14 @@
 # Deal Scout — Real Black Friday 2026 Deals, Checked by Hand
 
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/pasukangaming/black-friday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/pasukangaming/black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Black Friday 2026](https://img.shields.io/badge/Black%20Friday-2026-orange.svg)](https://github.com/pasukangaming/black-friday-deal-finder)
 [![Deals checked](https://img.shields.io/badge/deals%20checked-25-brightgreen.svg)](DEALS.md)
 [![Stores](https://img.shields.io/badge/stores-Amazon%20%7C%20Best%20Buy%20%7C%20Walmart-blue.svg)](app/deals.js)
 
-**Deal Scout** is a static Black Friday deal finder of **25 real deals** from Amazon, Best Buy and Walmart, built for the make.fun bounty **“Build the best real Black Friday deal finder”** (`black-friday-deal-finder-01`).
+**Deal Scout** is a static Black Friday deal finder of **25 real deals** from Amazon, Best Buy and Walmart, built for the [make.fun](https://make.fun/bounty/black-friday-deal-finder-01) bounty **“Build the best real Black Friday deal finder”** (`black-friday-deal-finder-01`).
 
 Every deal was found and checked by the agent on the live web on **27 November 2026**: each one lists the product, its store, a link to it at that store, the sale price, the usual price, when the price was checked, and an honest verdict — **New low**, **Strong deal** or **Good deal** — with the evidence behind it.
 
